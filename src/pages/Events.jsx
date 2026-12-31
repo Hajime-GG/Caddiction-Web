@@ -6,7 +6,7 @@ import { motion } from "motion/react";
 import AnimatedContent from "../components/reactbits/AnimatedContent";
 import SpotlightCard from "../components/reactbits/SpotlightCard";
 
-import { events } from "../data/content";
+import { events, workshops } from "../data/content";
 
 export default function Events() {
   const [selectedEvent, setSelectedEvent] = useState(null);
@@ -318,6 +318,202 @@ export default function Events() {
 </div>
         </div>
       </section>
+
+            {/* =====================================================
+          EVENTS
+          ===================================================== */}
+
+      <section className="px-5 pb-28 sm:px-8 lg:px-12">
+
+        <div className="mx-auto max-w-[1400px]">
+
+          {/* Section heading */}
+          <div className="mb-8 flex items-end justify-between gap-6 border-b border-[var(--border-soft)] pb-4">
+
+            <div>
+              <p className="font-mono text-[9px] uppercase tracking-[0.17em] text-[#fdb700]/75">
+                02 — WORKSHOPS
+              </p>
+
+              <h2 className="mt-2 text-2xl font-semibold tracking-tight sm:text-3xl">
+                Learn it. Design it. Build it.
+              </h2>
+            </div>
+
+            <span className="hidden font-mono text-[8px] uppercase tracking-[0.15em] text-[var(--text-soft)] sm:block">
+              04 WORKSHOPS
+            </span>
+
+          </div>
+
+<div className="grid gap-4 lg:grid-cols-2">
+
+  {workshops.map((event, index) => {
+    const Icon = event.icon;
+
+    return (
+      <AnimatedContent
+        key={event.name}
+        delay={index * 0.07}
+      >
+        <SpotlightCard
+          onClick={() => setSelectedEvent(event)}
+          className="
+            group
+            relative
+            min-h-[380px]
+            cursor-pointer
+            rounded-[2rem]
+            border
+            border-[var(--border-soft)]
+            bg-[var(--page-surface)]
+            p-6
+            backdrop-blur-2xl
+            transition-all
+            duration-500
+            hover:border-white/[0.16]
+            sm:p-8
+          "
+        >
+
+          {/* Top */}
+          <div className="relative z-10 flex items-start justify-between">
+
+            <div
+              className="
+                flex
+                h-11
+                w-11
+                items-center
+                justify-center
+                rounded-xl
+                border
+                border-[var(--border-soft)]
+                bg-[var(--page-surface-hover)]
+              "
+            >
+              <Icon
+                size={19}
+                strokeWidth={1.5}
+                className="text-[#fdb700]"
+              />
+            </div>
+
+            <span className="font-mono text-[9px] tracking-[0.15em] text-[var(--text-soft)]">
+              {event.number}
+            </span>
+
+          </div>
+
+          {/* Content */}
+          <div className="relative z-10 mt-20">
+
+            <p className="font-mono text-[8px] uppercase tracking-[0.17em] text-[#fdb700]/70">
+              {event.category}
+            </p>
+
+            <h3
+              className="
+                mt-2
+                max-w-xl
+                text-3xl
+                font-bold
+                uppercase
+                leading-none
+                tracking-[-0.045em]
+                sm:text-4xl
+              "
+            >
+              {event.name}
+            </h3>
+
+            <p
+              className="
+                mt-5
+                max-w-lg
+                text-sm
+                leading-6
+                text-[var(--text-muted)]
+              "
+            >
+              {event.description}
+            </p>
+
+          </div>
+
+          {/* Bottom */}
+          <div
+            className="
+              absolute
+              bottom-6
+              left-6
+              right-6
+              z-10
+              flex
+              items-end
+              justify-between
+              sm:bottom-8
+              sm:left-8
+              sm:right-8
+            "
+          >
+
+            <div className="flex flex-wrap gap-2">
+              {event.tags.map((tag) => (
+                <span
+                  key={tag}
+                  className="
+                    rounded-full
+                    border
+                    border-[var(--border-soft)]
+                    bg-[var(--page-surface-hover)]
+                    px-2.5
+                    py-1.5
+                    font-mono
+                    text-[7px]
+                    uppercase
+                    tracking-[0.12em]
+                    text-[var(--text-soft)]
+                  "
+                >
+                  {tag}
+                </span>
+              ))}
+            </div>
+
+            <div
+              className="
+                flex
+                h-9
+                w-9
+                shrink-0
+                items-center
+                justify-center
+                rounded-full
+                border
+                border-[var(--border-soft)]
+                bg-[var(--page-surface-hover)]
+                transition-all
+                duration-300
+                group-hover:border-[#fdb700]/40
+                group-hover:bg-[#fdb700]
+                group-hover:text-black
+              "
+            >
+              <ArrowUpRight size={15} />
+            </div>
+
+          </div>
+
+        </SpotlightCard>
+      </AnimatedContent>
+    );
+  })}
+
+</div>
+        </div>
+        </section>
+      
 
       {/* =====================================================
           PHOENIX STATEMENT

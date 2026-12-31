@@ -24,9 +24,11 @@ export const events = [
     accent: "cadx",
     tags: ["2D", "3D", "MODELLING"],
     images: [
-      "/events/cadx/1.jpg",
-      "/events/cadx/2.jpg",
-      "/events/cadx/3.jpg",
+      "/events/cadx/cad1.jpeg",
+      "/events/cadx/cad7.jpg",
+      "/events/cadx/cad3.jpeg",
+      "/events/cadx/cad8.jpg",
+      "/events/cadx/cad9.jpg",
     ],
   },
 
@@ -40,9 +42,9 @@ export const events = [
     accent: "cadence",
     tags: ["AUTOCAD", "DRAFTING", "PRECISION"],
     images: [
-      "/events/cadence/1.jpg",
-      "/events/cadence/2.jpg",
-      "/events/cadence/3.jpg",
+      "/events/cadence/cad4.jpg",
+      "/events/cadence/cad5.jpg",
+      "/events/cadence/cad6.jpg",
     ],
   },
 
@@ -56,9 +58,12 @@ export const events = [
     accent: "tower",
     tags: ["STRUCTURE", "BUILD", "LOAD"],
     images: [
-      "/events/toothpick-tower/1.jpg",
-      "/events/toothpick-tower/2.jpg",
-      "/events/toothpick-tower/3.jpg",
+      "/events/tower/tower1.jpg",
+      "/events/tower/tower2.jpg",
+      "/events/tower/tower3.jpg",
+      "/events/tower/tower4.jpg",
+      "/events/tower/tower5.jpg",
+      "/events/tower/tower6.jpg",
     ],
   },
 
@@ -72,12 +77,74 @@ export const events = [
     accent: "bridge",
     tags: ["BRIDGE", "FABRICATION", "LOAD"],
     images: [
-      "/events/ice-cream-bridge/1.jpg",
-      "/events/ice-cream-bridge/2.jpg",
-      "/events/ice-cream-bridge/3.jpg",
+      "/events/bridge/constructix1.jpg",
+      "/events/bridge/constructix2.jpg",
+      "/events/bridge/constructix3.jpg",
+      "/events/bridge/constructix4.jpg",
+      "/events/bridge/constructix5.jpg",
+      "/events/bridge/constructix6.jpg",
     ],
   },
 ];
+
+
+export const workshops = [
+  {
+    number: "01",
+    name: "AUTOCAD WORKSHOP",
+    category: "2D DRAFTING + DESIGN",
+    description: "Get hands-on with AutoCAD and learn to create precise technical drawings, layouts and professional 2D designs.",
+    icon: Box,
+    tags: ["AUTOCAD", "2D DESIGN", "DRAFTING"],
+    images: [
+      "/workshops/autocad/autocad1.jpg",
+      "/workshops/autocad/autocad2.jpg",
+      "/workshops/autocad/autocad3.jpg",
+      "/workshops/autocad/autocad4.jpg",
+    ],
+  },
+  {
+    number: "02",
+    name: "CATIA WORKSHOP",
+    category: "3D MODELLING + PRODUCT DESIGN",
+    description: "Explore 3D product design, from creating complex parts to understanding assemblies and engineering models.",
+    icon: Layers3,
+    tags: ["CATIA", "3D MODELLING", "PRODUCT DESIGN"],
+    images: [
+      "/workshops/catia/catia1.jpg",
+      "/workshops/catia/catia2.jpg",
+      "/workshops/catia/catia3.jpg",
+      "/workshops/catia/catia4.jpg",
+    ],
+  },
+  {
+    number: "03",
+    name: "SOLIDWORKS INSTALLATION WORKSHOP",
+    category: "INSTALLATION",
+    description: "Installing one of the core applications for any CAD enthusiast.",
+    icon: Hammer,
+    tags: ["SOLIDWORKS", "MECHANICAL", "3D DESIGN"],
+    images: [
+      "/workshops/solidworks/solidworks1.jpg",
+      "/workshops/solidworks/solidworks2.jpg",
+      "/workshops/solidworks/solidworks3.jpg",
+    ],
+  },
+  {
+    number: "04",
+    name: "TINKERCAD WORKSHOP",
+    category: "3D DESIGN + PROTOTYPING",
+    description: "Get started with digital design through an accessible introduction to 3D modelling and creative prototyping.",
+    icon: Trophy,
+    tags: ["TINKERCAD", "3D DESIGN", "PROTOTYPING"],
+    images: [
+      "/workshops/tinkercad/tinkercad1.jpeg",
+      "/workshops/tinkercad/tinkercad2.jpeg",
+      "/workshops/tinkercad/tinkercad3.jpeg",
+    ],
+  },
+];
+
 
 export const principles = [
   ["01", "Learn", "Master the tools that turn engineering ideas into geometry."],
