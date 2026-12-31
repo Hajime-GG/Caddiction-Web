@@ -99,7 +99,7 @@ export default function EventGalleryModal({ event, onClose }) {
             ease: [0.22, 1, 0.36, 1],
           }}
         >
-          {/* Close */}
+          
           <button
             type="button"
             onClick={onClose}
@@ -116,7 +116,7 @@ export default function EventGalleryModal({ event, onClose }) {
             <X size={17} />
           </button>
 
-          {/* Gallery */}
+          
           <div className="relative">
             <div className="overflow-hidden" ref={emblaRef}>
               <div className="flex touch-pan-y">
@@ -156,7 +156,7 @@ export default function EventGalleryModal({ event, onClose }) {
               </div>
             </div>
 
-            {/* Previous */}
+            
             {selectedIndex > 0 && (
               <button
                 type="button"
@@ -176,7 +176,7 @@ export default function EventGalleryModal({ event, onClose }) {
               </button>
             )}
 
-            {/* Next */}
+            
             {selectedIndex < event.images.length - 1 && (
               <button
                 type="button"
@@ -197,7 +197,7 @@ export default function EventGalleryModal({ event, onClose }) {
             )}
           </div>
 
-          {/* Dots */}
+          
           <div className="flex justify-center gap-1.5 pt-4">
             {event.images.map((_, index) => (
               <button
@@ -217,7 +217,7 @@ export default function EventGalleryModal({ event, onClose }) {
             ))}
           </div>
 
-          {/* Information */}
+          
           <div className="p-6 sm:p-8">
             <p className="font-mono text-[8px] uppercase tracking-[0.18em] text-[#fdb700]">
               {event.tag}

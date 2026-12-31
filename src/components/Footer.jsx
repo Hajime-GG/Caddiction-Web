@@ -30,7 +30,7 @@ const goHome = () => {
           backdrop-blur-2xl
         "
       >
-        {/* Main */}
+        
         <div
           className="
             grid grid-cols-1 gap-9
@@ -40,7 +40,7 @@ const goHome = () => {
             lg:gap-14 lg:p-12
           "
         >
-          {/* Brand */}
+          
           <div>
             <div className="flex items-center gap-3">
               <div
@@ -79,9 +79,9 @@ const goHome = () => {
             </p>
           </div>
 
-          {/* Explore + Contact */}
+          
           <div className="grid grid-cols-2 gap-5 sm:gap-8 lg:contents">
-            {/* Explore */}
+            
             <div>
               <p className="mb-4 font-mono text-[9px] uppercase tracking-[0.16em] text-[var(--text-soft)] sm:mb-5">
                 Explore
@@ -126,7 +126,7 @@ const goHome = () => {
               </div>
             </div>
 
-            {/* Contact */}
+            
             <div>
               <p className="mb-4 font-mono text-[9px] uppercase tracking-[0.16em] text-[var(--text-soft)] sm:mb-5">
                 Connect
@@ -182,7 +182,7 @@ const goHome = () => {
           </div>
         </div>
 
-        {/* Bottom */}
+        
         <div
           className="
             flex flex-col gap-3

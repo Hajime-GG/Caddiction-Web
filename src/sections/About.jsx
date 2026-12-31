@@ -9,7 +9,7 @@ export default function About() {
     <section id="about" className="px-4 py-20 sm:px-8 sm:py-28 lg:px-12 lg:py-36">
       <div className="mx-auto max-w-[1400px]">
 
-        {/* Heading */}
+      
         <SectionHeading
           eyebrow="01 — THE SOCIETY"
           title={
@@ -20,10 +20,10 @@ export default function About() {
           text="CADDiction is JEC's design society — a student-led space for learning CAD, solving design problems, teaching each other and getting our hands dirty."
         />
 
-        {/* Main content */}
+       
         <div className="mt-10 grid gap-7 sm:mt-16 sm:gap-10 lg:grid-cols-[1fr_0.9fr] lg:gap-16">
 
-          {/* Statement */}
+    
           <AnimatedContent
             className="
               flex flex-col justify-between
@@ -96,7 +96,7 @@ export default function About() {
             </div>
           </AnimatedContent>
 
-          {/* Principles */}
+     
           <motion.div
             className="grid gap-3"
             initial="hidden"

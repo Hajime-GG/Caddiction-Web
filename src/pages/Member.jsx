@@ -11,7 +11,7 @@ export default function Member({
     <AnimatePresence>
       {member && generation && (
         <>
-          {/* Backdrop */}
+         
           <motion.div
   className="fixed inset-0 z-[100] bg-black/70"
   initial={{ opacity: 0 }}
@@ -21,7 +21,7 @@ export default function Member({
   onClick={onClose}
 />
 
-          {/* Modal */}
+          
           <motion.div
   className="
     fixed inset-0 z-[110]
@@ -55,7 +55,7 @@ export default function Member({
               "
               onClick={(event) => event.stopPropagation()}
             >
-              {/* Close */}
+           
               <button
                 type="button"
                 onClick={onClose}
@@ -86,7 +86,7 @@ export default function Member({
 
               <div className="grid overflow-hidden rounded-[1.5rem] bg-white/[0.025] lg:grid-cols-[0.8fr_1.2fr] ">
 
-                {/* Image */}
+           
                 <div className="relative min-h-[360px] lg:min-h-[560px]">
                   <img
                   src={member.image || "/team/nopic.png"}
@@ -106,7 +106,7 @@ export default function Member({
                   </div>
                 </div>
 
-                {/* Information */}
+              
                 <div className="flex flex-col justify-center p-7 sm:p-10">
 
                   <p className="font-mono text-[12px] uppercase tracking-[0.17em] pl-2 text-[#fdb700]">
@@ -136,7 +136,7 @@ export default function Member({
                     {member.bio}
                   </p>
 
-                  {/* Skills */}
+              
                   <div className="mt-8">
                     <p className="font-mono text-[8px] uppercase tracking-[0.15em] text-white/30">
                       Works with
@@ -166,7 +166,7 @@ export default function Member({
                     </div>
                   </div>
 
-                  {/* Website builder credit */}
+                 
                   {member.website && (
                     <div
                       className="

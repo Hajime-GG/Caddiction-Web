@@ -32,7 +32,7 @@ export default function Join() {
             events, workshops and activities, and be part of the community.
           </p>
 
-          {/* QR CARD */}
+       
           <div className="mx-auto mt-10 w-fit rounded-[2rem] border border-[var(--border-soft)] bg-[var(--page-surface)] shadow-2xl backdrop-blur-2xl sm:p-5">
             <div className="overflow-hidden rounded-[1.35rem] ">
               <img
@@ -47,7 +47,7 @@ export default function Join() {
             </p>
           </div>
 
-          {/* WHATSAPP BUTTON */}
+          
           <a
             href="https://chat.whatsapp.com/KGnuiTJNfCGD3MKSy5Bx1y"
             target="_blank"
@@ -76,7 +76,7 @@ export default function Join() {
             <ArrowUpRight size={15} />
           </a>
 
-          {/* BACK */}
+        
           <div className="mt-8">
             <Link
               to="/"

@@ -12,7 +12,7 @@ export default function Arsenal() {
     >
       <div className="mx-auto max-w-[1400px]">
 
-        {/* Heading */}
+      
         <div className="flex items-end justify-between gap-8">
           <SectionHeading
             eyebrow="02 — THE ARSENAL"
@@ -35,7 +35,7 @@ export default function Arsenal() {
         </div>
 
         
-{/* Tool grid */}
+
 <div
   className="
     mt-9 grid grid-cols-2 gap-3
@@ -62,7 +62,7 @@ export default function Arsenal() {
         sm:min-h-[210px] sm:rounded-[1.5rem] sm:p-6
       "
     >
-      {/* Top */}
+
       <div className="flex items-start justify-between">
         <div
           className="
@@ -93,7 +93,7 @@ export default function Arsenal() {
         />
       </div>
 
-      {/* Logo */}
+   
       <div className="flex h-[76px] items-center justify-center sm:h-[90px]">
         <img
           src={tool.image}
@@ -109,7 +109,7 @@ export default function Arsenal() {
         />
       </div>
 
-      {/* Content */}
+
       <div className="mt-auto pt-3">
         <p
           className="
@@ -133,7 +133,7 @@ export default function Arsenal() {
         </h3>
       </div>
 
-      {/* Number */}
+  
       <span
         className="
           absolute bottom-4 right-4

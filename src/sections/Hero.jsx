@@ -18,7 +18,7 @@ export default function Hero() {
         lg:px-12
       "
     >
-      {/* Ambient yellow light */}
+   
       <div
         aria-hidden="true"
         className="
@@ -49,7 +49,7 @@ export default function Hero() {
         "
       />
 
-      {/* Very subtle engineering grid */}
+    
       <div
         aria-hidden="true"
         className="
@@ -73,7 +73,7 @@ export default function Hero() {
           justify-between
         "
       >
-        {/* Top metadata */}
+      
         <div
           className="
             flex
@@ -107,7 +107,7 @@ export default function Hero() {
           </span>
         </div>
 
-        {/* Main */}
+   
         <div
           className="
             grid
@@ -121,7 +121,7 @@ export default function Hero() {
             lg:py-10
           "
         >
-          {/* Copy */}
+   
           <div className="max-w-3xl">
 
             <p
@@ -183,7 +183,7 @@ export default function Hero() {
               </p>
             </div>
 
-            {/* Actions */}
+    
             <div className="mt-8 flex flex-wrap items-center gap-3">
               <a
                 href="/join"
@@ -240,7 +240,7 @@ export default function Hero() {
             </div>
           </div>
 
-          {/* Logo glass panel */}
+          
           <motion.div
             initial={{
               opacity: 0,
@@ -274,7 +274,7 @@ export default function Hero() {
                 sm:p-7
               "
             >
-              {/* Inner glass */}
+         
               <div
                 className="
                   absolute
@@ -288,7 +288,7 @@ export default function Hero() {
                 "
               />
 
-              {/* Yellow glow behind logo */}
+           
               <div
                 className="
                   absolute
@@ -304,7 +304,7 @@ export default function Hero() {
                 "
               />
 
-              {/* Actual logo */}
+             
               <div
                 className="
                   absolute
@@ -325,7 +325,7 @@ export default function Hero() {
                 />
               </div>
 
-              {/* Floating labels */}
+              
               <div
                 className="
                   absolute
@@ -345,7 +345,7 @@ export default function Hero() {
                 <GlassLabel icon={<Cpu size={13} />} text="SIM" />
               </div>
 
-              {/* Corner metadata */}
+              
               <span
                 className="
                   absolute
@@ -381,7 +381,7 @@ export default function Hero() {
               </span>
             </div>
 
-            {/* Caption */}
+       
             <div className="mt-4 flex items-center justify-between px-1">
               <span className="font-mono text-[8px] uppercase tracking-[0.15em] text-[var(--text-soft)]">
                 Design Society of JEC
@@ -394,7 +394,7 @@ export default function Hero() {
           </motion.div>
         </div>
 
-        {/* Bottom */}
+    
         <div
           className="
             flex

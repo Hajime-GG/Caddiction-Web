@@ -148,7 +148,7 @@ className="
           transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
           onMouseDown={(event) => event.stopPropagation()}
         >
-          {/* Close */}
+          
           <button
             type="button"
             onClick={onClose}
@@ -168,7 +168,7 @@ className="
 
           <div className="grid lg:grid-cols-[0.85fr_1.15fr]">
 
-            {/* Left: Contact information */}
+            
             <div
               className="
               hidden lg:block
@@ -285,7 +285,7 @@ className="
               </div>
             </div>
 
-            {/* Right: Message form */}
+            
             <div className="p-4 sm:p-9 lg:p-10">
               <p className="font-mono text-[9px] uppercase tracking-[0.18em] text-[#fdb700]">
                 Send a message

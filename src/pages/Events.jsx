@@ -20,13 +20,11 @@ export default function Events() {
   return (
     <main className="min-h-screen bg-[var(--page-bg)] text-[var(--text-main)]">
       
-      {/* =====================================================
-          INTRO
-          ===================================================== */}
+
 
       <section className="relative overflow-hidden px-5 pb-20 pt-32 sm:px-8 lg:px-12 lg:pb-28 lg:pt-40">
 
-        {/* Ambient light */}
+        
         <div
           aria-hidden="true"
           className="
@@ -122,15 +120,13 @@ export default function Events() {
         </div>
       </section>
 
-      {/* =====================================================
-          EVENTS
-          ===================================================== */}
+
 
       <section className="px-5 pb-28 sm:px-8 lg:px-12">
 
         <div className="mx-auto max-w-[1400px]">
 
-          {/* Section heading */}
+
           <div className="mb-8 flex items-end justify-between gap-6 border-b border-[var(--border-soft)] pb-4">
 
             <div>
@@ -149,8 +145,7 @@ export default function Events() {
 
           </div>
 
-          {/* Event cards */}
-          {/* Event cards */}
+
 <div className="grid gap-4 lg:grid-cols-2">
 
   {events.map((event, index) => {
@@ -181,7 +176,7 @@ export default function Events() {
           "
         >
 
-          {/* Top */}
+      
           <div className="relative z-10 flex items-start justify-between">
 
             <div
@@ -210,7 +205,7 @@ export default function Events() {
 
           </div>
 
-          {/* Content */}
+          
           <div className="relative z-10 mt-20">
 
             <p className="font-mono text-[8px] uppercase tracking-[0.17em] text-[#fdb700]/70">
@@ -246,7 +241,7 @@ export default function Events() {
 
           </div>
 
-          {/* Bottom */}
+        
           <div
             className="
               absolute
@@ -319,15 +314,13 @@ export default function Events() {
         </div>
       </section>
 
-            {/* =====================================================
-          EVENTS
-          ===================================================== */}
+
 
       <section className="px-5 pb-28 sm:px-8 lg:px-12">
 
         <div className="mx-auto max-w-[1400px]">
 
-          {/* Section heading */}
+        
           <div className="mb-8 flex items-end justify-between gap-6 border-b border-[var(--border-soft)] pb-4">
 
             <div>
@@ -376,7 +369,7 @@ export default function Events() {
           "
         >
 
-          {/* Top */}
+     
           <div className="relative z-10 flex items-start justify-between">
 
             <div
@@ -405,7 +398,7 @@ export default function Events() {
 
           </div>
 
-          {/* Content */}
+     
           <div className="relative z-10 mt-20">
 
             <p className="font-mono text-[8px] uppercase tracking-[0.17em] text-[#fdb700]/70">
@@ -441,7 +434,7 @@ export default function Events() {
 
           </div>
 
-          {/* Bottom */}
+          
           <div
             className="
               absolute
@@ -515,9 +508,7 @@ export default function Events() {
         </section>
       
 
-      {/* =====================================================
-          PHOENIX STATEMENT
-          ===================================================== */}
+
 
       <section className="px-5 pb-28 sm:px-8 lg:px-12">
 

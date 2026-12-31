@@ -65,7 +65,7 @@ export default function Creations() {
     <section className="px-4 pb-20 sm:px-8 sm:pb-28 lg:px-12 lg:pb-32">
       <div className="mx-auto max-w-[1400px]">
 
-        {/* Heading */}
+     
         <div className="mb-7 flex items-end justify-between gap-4 sm:mb-8">
           <div>
             <p className="font-mono text-[9px] uppercase tracking-[0.17em] text-[var(--text-soft)] sm:text-[11px]">
@@ -77,7 +77,7 @@ export default function Creations() {
             </h2>
           </div>
 
-          {/* Controls */}
+        
           <div className="flex shrink-0 items-center gap-2">
             <button
               type="button"
@@ -115,7 +115,7 @@ export default function Creations() {
           </div>
         </div>
 
-        {/* Carousel */}
+   
         <div
           ref={carouselRef}
           className="creations-carousel"
@@ -137,13 +137,13 @@ export default function Creations() {
                 bg-[var(--page-surface)]
               ">
 
-                {/* Ambient background / fallback */}
+                
                 <div className="
                   absolute inset-0
                   bg-[radial-gradient(circle_at_50%_40%,rgba(253,183,0,0.12),transparent_55%)]
                 " />
 
-                {/* Photograph */}
+               
                 <img
                 src={item.image}
                 alt={`${item.title} — CADDiction`}
@@ -164,7 +164,7 @@ export default function Creations() {
                 `}
               />
 
-                {/* Caption */}
+             
                 <div className="
                   absolute inset-x-0 bottom-0
                   flex items-end justify-between gap-3

@@ -60,7 +60,7 @@ function MemberCarousel({
                   group-hover:border-white/[0.16]
                 "
               >
-                {/* Photo */}
+                
                 <div
                   className="
                     relative aspect-[4/4.5] overflow-hidden
@@ -131,7 +131,7 @@ function MemberCarousel({
                   </div>
                 </div>
 
-                {/* Card footer */}
+               
                 <div
                   className="
                     mt-auto flex items-center justify-between
@@ -356,9 +356,7 @@ export default function Team() {
   return (
     <main className="min-h-screen bg-[var(--page-bg)] text-[var(--text-main)]">
 
-      {/* =====================================================
-          INTRO
-      ===================================================== */}
+
 
       <section className="relative overflow-hidden px-5 pb-20 pt-32 sm:px-8 lg:px-12 lg:pb-28 lg:pt-40">
 
@@ -450,9 +448,7 @@ export default function Team() {
         </div>
       </section>
 
-      {/* =====================================================
-          GENERATIONS
-      ===================================================== */}
+
 
       <section className="px-5 pb-32 sm:px-8 lg:px-12">
         <div className="mx-auto max-w-[1400px]">
@@ -489,9 +485,7 @@ export default function Team() {
                 className="mb-24 last:mb-0"
               >
 
-                {/* =====================================================
-                    GENERATION HEADING
-                ===================================================== */}
+
 
                 <AnimatedContent>
                   <div className="mb-8 border-b border-[var(--border-soft)] pb-5">
@@ -540,9 +534,7 @@ export default function Team() {
                   </div>
                 </AnimatedContent>
 
-                {/* =====================================================
-                    SOCIETY LEADERSHIP CAROUSEL
-                ===================================================== */}
+
 
                 <div className="mb-12">
                   <div className="mb-5 flex items-center justify-between">
@@ -571,15 +563,12 @@ export default function Team() {
                   />
                 </div>
 
-                {/* =====================================================
-                    TEAMS & DEPARTMENTS
-                ===================================================== */}
+
 
                 {generation.teams?.length > 0 && (
                   <div className="mt-14">
 
-                    {/* Collapsible heading */}
-
+                  
                     <button
                       type="button"
                       onClick={() => toggleTeams(generation.id)}
@@ -625,7 +614,7 @@ export default function Team() {
                       </div>
                     </button>
 
-                    {/* Collapsible team grid */}
+               
 
                     <AnimatePresence initial={false}>
                       {isTeamsExpanded && (
@@ -644,7 +633,7 @@ export default function Team() {
                         >
                           <div className="pt-7">
 
-                            {/* Team cards */}
+                    
 
                             <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:gap-4">
 
@@ -736,7 +725,7 @@ export default function Team() {
 
                             </div>
 
-                            {/* Selected team details */}
+                            
 
                             <AnimatePresence mode="wait">
                               {selectedTeam && (
@@ -756,7 +745,7 @@ export default function Team() {
                                   "
                                 >
 
-                                  {/* Team heading */}
+                               
 
                                   <div className="mb-8 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
 
@@ -801,7 +790,7 @@ export default function Team() {
 
                                   </div>
 
-                                  {/* Team leads */}
+                                
 
                                   <div>
                                     <div className="mb-5 flex items-center justify-between">
@@ -835,7 +824,7 @@ export default function Team() {
                                     )}
                                   </div>
 
-                                  {/* Core members */}
+                               
 
                                   <div className="mt-10">
                                     <div className="mb-5 flex items-center justify-between">
@@ -887,9 +876,7 @@ export default function Team() {
         </div>
       </section>
 
-      {/* =====================================================
-          MEMBER MODAL
-      ===================================================== */}
+
 
       <Member
         member={selectedMember}
