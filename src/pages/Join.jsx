@@ -32,49 +32,16 @@ export default function Join() {
             events, workshops and activities, and be part of the community.
           </p>
 
-       
-          <div className="mx-auto mt-10 w-fit rounded-[2rem] border border-[var(--border-soft)] bg-[var(--page-surface)] shadow-2xl backdrop-blur-2xl sm:p-5">
-            <div className="overflow-hidden rounded-[1.35rem] ">
-              <img
-                src="/whatsapp-qr.jpeg"
-                alt="CADDiction WhatsApp group QR code"
-                className="h-56 w-56 object-contain sm:h-64 sm:w-64"
-              />
-            </div>
+          <p className="mx-auto mt-7 max-w-md text-sm leading-6 text-[var(--text-muted)] sm:text-base">
+            Join us and become a part of caddiction
+          </p>
 
-            <p className="mt-4 font-mono text-[8px] uppercase tracking-[0.14em] text-[var(--text-soft)]">
-              Scan to join
-            </p>
-          </div>
+          <p className="mx-auto mt-7 max-w-md text-sm leading-6 text-[var(--text-muted)] sm:text-base">
 
-          
-          <a
-            href="https://chat.whatsapp.com/KGnuiTJNfCGD3MKSy5Bx1y"
-            target="_blank"
-            rel="noreferrer"
-            className="
-              mx-auto
-              mt-6
-              inline-flex
-              items-center
-              gap-2
-              rounded-full
-              bg-[#fdb700]
-              px-6
-              py-3.5
-              text-xs
-              font-semibold
-              text-black
-              transition-all
-              duration-300
-              hover:-translate-y-0.5
-              hover:bg-[#ffc52b]
-              hover:shadow-[0_10px_35px_rgba(253,183,0,0.18)]
-            "
-          >
-            Join WhatsApp
-            <ArrowUpRight size={15} />
-          </a>
+            +91 9101672755 <br></br> 
+            +91 8761914195
+          </p>
+
 
         
           <div className="mt-8">

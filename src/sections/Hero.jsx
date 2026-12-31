@@ -1,5 +1,6 @@
 import { ArrowDownRight, ArrowUpRight, Box, Cpu, PenTool } from "lucide-react";
 import { motion } from "motion/react";
+import { Link } from "react-router-dom";
 
 import BlurText from "../components/reactbits/BlurText";
 import ShinyText from "../components/reactbits/ShinyText";
@@ -185,36 +186,37 @@ export default function Hero() {
 
     
             <div className="mt-8 flex flex-wrap items-center gap-3">
-              <a
-                href="/join"
-                className="
-                  group
-                  inline-flex
-                  items-center
-                  gap-2
-                  rounded-full
-                  bg-[#fdb700]
-                  px-5
-                  py-3
-                  text-sm
-                  font-semibold
-                  text-black
-                  transition-all
-                  duration-300
-                  hover:gap-3
-                  hover:shadow-[0_0_35px_rgba(253,183,0,0.20)]
-                "
-              >
-                Become a Member 
+                        <Link
+            to="/join"
+            className="
+              group
+              inline-flex
+              items-center
+              gap-2
+              rounded-full
+              bg-[#fdb700]
+              px-5
+              py-3
+              text-sm
+              font-semibold
+              text-black
+              transition-all
+              duration-300
+              hover:gap-3
+              hover:shadow-[0_0_35px_rgba(253,183,0,0.20)]
+            "
+          >
+            Become a Member
 
-                <ArrowUpRight
-                  size={16}
-                  className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:translate-y-0.5"
-                />
-              </a>
+            <ArrowUpRight
+              size={16}
+              className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:translate-y-0.5"
+            />
+          </Link>
 
               <a
-                href="/team"
+                href="https://www.instagram.com/p/Dfhm-dwEhnH/?avpt=MWI5ZmFrOGE2bzRlYw=="
+                target="_blank"
                 className="
                   inline-flex
                   items-center
